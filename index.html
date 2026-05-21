@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD2 Pineapple Ripening Kinetics - SFP Agro Product Technology</title>
+    <!-- Tailwind CSS for modern responsive layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter for academic & clean design -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chart.js for smooth mathematical animations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome for agricultural and bioscience icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .math-card {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen flex flex-col justify-between text-slate-800">
+
+    <!-- HEADER -->
+    <header class="bg-emerald-800 text-white shadow-md border-b-4 border-amber-500 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-amber-400 p-2.5 rounded-xl shadow-inner text-emerald-900 animate-pulse">
+                    <i class="fa-solid fa-apple-whole text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-black tracking-tight flex items-center gap-2">
+                        MALAYSIAN AGRO-PRODUCT BIOSCIENCE <span class="text-amber-400">MATH LAB</span>
+                    </h1>
+                    <p class="text-xs text-emerald-100 font-medium">SFP: Agro Product Technology — Post-Harvest Analysis</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 bg-emerald-900/60 px-4 py-1.5 rounded-full border border-emerald-700">
+                <span class="w-2.5 h-2.5 bg-green-400 rounded-full animate-ping"></span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-green-200">Interactive Derivative Engine</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main class="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8 flex-grow grid grid-cols-1 lg:grid-cols-12 gap-6 w-full">
+        
+        <!-- LEFT COLUMN: Bioscience Context, Formula & Mathematical Explanation -->
+        <section class="lg:col-span-5 flex flex-col gap-6">
+            
+            <!-- Context Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-6 flex flex-col gap-4">
+                <div class="flex items-center gap-2 text-emerald-800">
+                    <i class="fa-solid fa-dna text-xl"></i>
+                    <h2 class="text-lg font-bold">The MD2 Pineapple Challenge</h2>
+                </div>
+                
+                <p class="text-sm leading-relaxed text-slate-600 text-justify">
+                    In Malaysia, the <strong>MD2 hybrid pineapple</strong> (<em>Ananas comosus</em>) is highly valued for its sweetness and gold-colored flesh. For food processors and agro-product specialists (under SFP training), determining the <strong>optimal harvesting index</strong> is crucial. 
+                </p>
+                
+                <div class="bg-amber-50 border-l-4 border-amber-500 p-3 rounded-r-lg">
+                    <p class="text-xs font-medium text-amber-900 leading-snug">
+                        <i class="fa-solid fa-triangle-exclamation mr-1 text-amber-600"></i>
+                        <strong>The Dilemma:</strong> Harvesting too early yields high acid and low sugar (poor taste profile). Harvesting too late leads to rapid field-fermentation (loss of post-harvest shelf life). We must track the exact speed of sugar synthesis to pinpoint peak maturity!
+                    </p>
+                </div>
+
+                <div class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                    <p class="font-semibold text-slate-700 mb-1"><i class="fa-solid fa-book-open mr-1"></i> Academic Data References:</p>
+                    <ul class="list-disc pl-4 space-y-1">
+                        <li><a href="https://www.mardi.gov.my/" target="_blank" class="text-emerald-600 hover:underline font-medium">MARDI (Malaysian Agricultural Research and Development Institute)</a> ripening guidelines</li>
+                        <li><a href="https://www.mpib.gov.my/" target="_blank" class="text-emerald-600 hover:underline font-medium">MPIB (Malaysian Pineapple Industry Board)</a> MD2 Post-Harvest Quality Index standards</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mathematical Formulas -->
+            <div class="math-card text-white rounded-2xl shadow-md p-6 flex flex-col gap-4 relative overflow-hidden">
+                <div class="absolute -right-8 -bottom-8 opacity-10 text-slate-300 text-9xl font-bold font-serif">
+                    f'
+                </div>
+                <div class="flex items-center gap-2 text-amber-400">
+                    <i class="fa-solid fa-calculator text-lg"></i>
+                    <h2 class="text-lg font-bold">Mathematical Model & Derivative</h2>
+                </div>
+                
+                <p class="text-xs text-slate-300 leading-relaxed">
+                    We model the sugar accumulation of the fruit (measured in <strong>Total Soluble Solids (TSS) / °Brix</strong>) over a ripening window of <strong>$x$ (0 to 30 Days)</strong> using a cubic ripening kinetics function:
+                </p>
+
+                <!-- Function f(x) -->
+                <div class="bg-slate-900/55 p-3.5 rounded-xl border border-slate-700 flex flex-col gap-1">
+                    <span class="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Sugar Accumulation Function</span>
+                    <div class="text-sm sm:text-lg font-mono font-bold tracking-wide">
+                        f(x) = -0.0005x³ + 0.02x² + 0.1x + 5.5
+                    </div>
+                    <span class="text-[10px] text-slate-400">Where f(x) represents Sugar Level in °Brix.</span>
+                </div>
+
+                <!-- Derivative f'(x) -->
+                <div class="bg-slate-900/55 p-3.5 rounded-xl border border-slate-700 flex flex-col gap-1">
+                    <span class="text-[10px] uppercase font-bold text-green-400 tracking-wider">Instantaneous Rate of Accumulation (Derivative)</span>
+                    <div class="text-sm sm:text-lg font-mono font-bold tracking-wide text-green-400">
+                        f'(x) = -0.0015x² + 0.04x + 0.1
+                    </div>
+                    <span class="text-[10px] text-slate-400">Where f'(x) represents rate of change in °Brix per day.</span>
+                </div>
+
+                <!-- Explanation of Derivative application -->
+                <div class="text-xs text-slate-300 border-t border-slate-800 pt-3 leading-relaxed">
+                    <strong class="text-amber-300"><i class="fa-solid fa-lightbulb mr-1"></i> Why this matters:</strong> 
+                    While $f(x)$ represents the exact sweetness at any day, the derivative <span class="text-green-400 font-bold font-mono">f'(x)</span> acts as our <strong>biosynthetic speed-ometer</strong>. It tells us whether ripening is speeding up, peaking, or decaying. This is key for designing post-harvest technologies.
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT COLUMN: Interactive Graph & Result Display -->
+        <section class="lg:col-span-7 flex flex-col gap-6">
+            
+            <!-- Graph container -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4 sm:p-6 flex flex-col gap-4">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-800">MD2 Ripening Curve Tracker</h2>
+                        <p class="text-xs text-slate-500">Click anywhere on the graph or use the timeline slider to inspect ripening rates.</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <span class="px-2 py-1 text-[10px] font-bold rounded bg-emerald-100 text-emerald-800 flex items-center gap-1">
+                            <i class="fa-solid fa-chart-line"></i> °Brix Sugar Curve
+                        </span>
+                        <span class="px-2 py-1 text-[10px] font-bold rounded bg-green-100 text-green-800 flex items-center gap-1">
+                            <i class="fa-solid fa-gauge"></i> Rate of Change f'(x)
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Chart Canvas -->
+                <div class="relative w-full h-64 sm:h-80 lg:h-96">
+                    <canvas id="ripeningChart"></canvas>
+                </div>
+
+                <!-- Timeline Slider -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200/60 flex flex-col gap-2">
+                    <div class="flex justify-between items-center text-xs font-semibold text-slate-600">
+                        <span>Timeline Slider (Day 0 to 30)</span>
+                        <span id="sliderValueText" class="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Day 15</span>
+                    </div>
+                    <input type="range" id="timeSlider" min="0" max="30" step="1" value="15" 
+                           class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <div class="flex justify-between text-[10px] text-slate-400 font-bold uppercase tracking-wider">
+                        <span>Day 0 (Green Mature)</span>
+                        <span>Day 15 (Golden Half-Ripe)</span>
+                        <span>Day 30 (Overripe)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Bioscience Analysis Display -->
+            <div id="inspectorPanel" class="bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl shadow-sm border border-emerald-200/80 p-6 flex flex-col gap-6 transition-all duration-300 transform scale-100">
+                <div class="flex items-center gap-3 border-b border-emerald-100 pb-4">
+                    <div id="statusIcon" class="bg-emerald-600 text-white rounded-xl p-3 shadow-sm">
+                        <i class="fa-solid fa-temperature-half text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-[10px] uppercase font-extrabold text-emerald-700 tracking-wider">Live Bioscience Inspector</div>
+                        <h3 id="currentDayTitle" class="text-xl font-bold text-slate-800">Day 15 — Active Sugar Synthesis</h3>
+                    </div>
+                </div>
+
+                <!-- Metrics Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    
+                    <!-- sugar level (f(x)) -->
+                    <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Sugar Level f(x)</span>
+                            <div id="brixVal" class="text-2xl font-black text-slate-800 mt-1">11.13 °Brix</div>
+                        </div>
+                        <span class="text-[10px] text-slate-500 mt-2 flex items-center gap-1">
+                            <i class="fa-solid fa-cubes text-slate-400"></i> Total Soluble Solids
+                        </span>
+                    </div>
+
+                    <!-- derivative (f'(x)) -->
+                    <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-green-600 font-bold flex items-center gap-1">
+                                Rate of Change f'(x) <i class="fa-solid fa-arrow-trend-up"></i>
+                            </span>
+                            <div id="derivativeVal" class="text-2xl font-black text-green-600 mt-1">+0.36 °Brix/day</div>
+                        </div>
+                        <span class="text-[10px] text-slate-500 mt-2 flex items-center gap-1">
+                            <i class="fa-solid fa-gauge-high text-slate-400"></i> Ripening velocity
+                        </span>
+                    </div>
+
+                    <!-- maturity index status -->
+                    <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">MPIB Stage Index</span>
+                            <div id="maturityStage" class="text-lg font-black text-amber-600 mt-1">Stage 3: Yellow Trace</div>
+                        </div>
+                        <span id="harvestLabel" class="text-[10px] text-slate-500 mt-2 font-medium flex items-center gap-1">
+                            <i class="fa-solid fa-truck-harvesting text-slate-400"></i> Transport Ready
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Layman Explanation Card -->
+                <div class="bg-emerald-900 text-emerald-50 rounded-xl p-4 shadow-inner flex flex-col gap-2">
+                    <span class="text-[10px] uppercase tracking-wider text-amber-400 font-bold flex items-center gap-1">
+                        <i class="fa-solid fa-comment-dots"></i> Layman Interpretation (What this means to a farmer/processor)
+                    </span>
+                    <p id="laymanText" class="text-xs sm:text-sm leading-relaxed font-light">
+                        "The fruit has entered its peak sugar phase. The derivative is at its maximum of +0.36 Brix/day, meaning the sugar is accumulating faster today than at any other day in the lifecycle. Perfect phase for shipping as sweetness is locked in but cell walls are still structurally firm."
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex flex-col gap-1 items-center md:items-start text-center md:text-left">
+                <p class="font-bold text-slate-300">SFP: Agro Product Technology Lab — Universiti Malaysia Agro-Innovation</p>
+                <p>Designed for undergraduate food technology, bioscience, and post-harvest physiological calculus.</p>
+            </div>
+            <div class="flex gap-4">
+                <span class="text-slate-500 hover:text-amber-400 transition-colors cursor-help"><i class="fa-solid fa-graduation-cap"></i> Calculus in Bioscience</span>
+                <span class="text-slate-500 hover:text-amber-400 transition-colors cursor-help"><i class="fa-solid fa-seedling"></i> MD2 Ripening Standard</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mathematical functions
+        // f(x) = -0.0005x³ + 0.02x² + 0.1x + 5.5
+        function getSugarLevel(x) {
+            return (-0.0005 * Math.pow(x, 3)) + (0.02 * Math.pow(x, 2)) + (0.1 * x) + 5.5;
+        }
+
+        // f'(x) = -0.0015x² + 0.04x + 0.1
+        function getSugarDerivative(x) {
+            return (-0.0015 * Math.pow(x, 2)) + (0.04 * x) + 0.1;
+        }
+
+        // Generate entire range of data (days 0 to 30) for Chart.js
+        const labels = Array.from({length: 31}, (_, i) => i);
+        const sugarData = labels.map(day => parseFloat(getSugarLevel(day).toFixed(3)));
+        const derivativeData = labels.map(day => parseFloat(getSugarDerivative(day).toFixed(3)));
+
+        // Layman and Bioscience categorization based on day index
+        const stageDescriptions = [
+            {
+                title: "Day 0-5: Green Mature Stage",
+                brixLabel: "Stage 1 (Pure Green Skin)",
+                harvestInfo: "❌ Too early to harvest",
+                icon: "fa-solid fa-seedling",
+                color: "emerald",
+                desc: "The pineapple has just developed fully but remains completely starch-dense. Acid levels are high (citric/malic acid), and sugar levels are sitting near basic 5.5 Brix. The derivative f'(x) is low (~0.1), showing that sugar synthesis hasn't kicked into high gear yet. Harvesting now results in sour, unmarketable fruit."
+            },
+            {
+                title: "Day 6-11: Early Yellowing Stage",
+                brixLabel: "Stage 2 (Yellow at base)",
+                harvestInfo: "⚠️ Long-distance export",
+                icon: "fa-solid fa-hourglass-half",
+                color: "lime",
+                desc: "Active metabolic activation! Starch-to-sugar enzymatic conversion is speeding up. The derivative f'(x) is climbing steadily, representing accelerating sugar synthesis. This is the stage targeted by Malaysian fresh exporters shipping to the Middle East or East Asia via sea freight; the fruit sweetens en route while remaining physically robust."
+            },
+            {
+                title: "Day 12-18: Optimal Sugar-Rush Stage",
+                brixLabel: "Stage 3 (Golden Yellow Hue)",
+                harvestInfo: "✅ PRIME HARVESTING WINDOW",
+                icon: "fa-solid fa-circle-check",
+                color: "amber",
+                desc: "Peak biosynthetic efficiency! The derivative f'(x) reaches its mathematical maximum near Day 13-14 at over +0.36 Brix per day. Ripening speed is at its fastest. The pineapple skin is vibrant yellow-orange. Total sugar reaches excellent standard levels (~10-12 Brix). Ideal for immediate air-freight export or premium fresh local cuts."
+            },
+            {
+                title: "Day 19-24: Over-Mature Processing Stage",
+                brixLabel: "Stage 4 (Deep Golden Orange)",
+                harvestInfo: "🏭 Fast-track to Canning/Juice",
+                icon: "fa-solid fa-industry",
+                color: "orange",
+                desc: "Sugar accumulation is maxed out, but the rate of change f'(x) is falling rapidly back towards zero. This indicates that starch reserves are fully depleted and sweetening has plateaued. The fruit is soft, juicy, and perfect for industrial processing into canned pineapple slices, jams, and juices. Cannot survive fresh shipment handling."
+            },
+            {
+                title: "Day 25-30: Senescent/Fermenting Stage",
+                brixLabel: "Stage 5 (Overripe & Alcoholic)",
+                harvestInfo: "❌ Spoiled / Bio-waste Risk",
+                icon: "fa-solid fa-triangle-exclamation",
+                color: "red",
+                desc: "The derivative f'(x) has plummeted below zero. The pineapple has stopped synthesizing sugars and is consuming its own reserves through internal cellular anaerobic fermentation (yeast activation). Flesh becomes soggy and translucent. Unsuitable for food consumption; can only be utilized for bioscience organic fertilizer extraction or animal silage feed."
+            }
+        ];
+
+        function getStageDetail(day) {
+            if (day <= 5) return stageDescriptions[0];
+            if (day <= 11) return stageDescriptions[1];
+            if (day <= 18) return stageDescriptions[2];
+            if (day <= 24) return stageDescriptions[3];
+            return stageDescriptions[4];
+        }
+
+        // Chart configuration
+        const ctx = document.getElementById('ripeningChart').getContext('2d');
+        
+        // Custom vertical line plugin for showing current selected inspection point
+        const activeLinePlugin = {
+            id: 'activeLine',
+            afterDraw: (chart) => {
+                if (chart.getActiveElements().length || selectedDayIndex !== null) {
+                    const activeIndex = selectedDayIndex !== null ? selectedDayIndex : chart.getActiveElements()[0].index;
+                    const ctx = chart.ctx;
+                    const xAxis = chart.scales.x;
+                    const yAxis = chart.scales.y;
+                    const xPos = xAxis.getPixelForValue(activeIndex);
+
+                    ctx.save();
+                    ctx.beginPath();
+                    ctx.setLineDash([5, 5]);
+                    ctx.lineWidth = 1.5;
+                    ctx.strokeStyle = '#e11d48'; // Rose red for high visibility trace
+                    ctx.moveTo(xPos, yAxis.top);
+                    ctx.lineTo(xPos, yAxis.bottom);
+                    ctx.stroke();
+                    ctx.restore();
+                }
+            }
+        };
+
+        const ripeningChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [
+                    {
+                        label: 'f(x) Sugar Concentration (°Brix)',
+                        data: sugarData,
+                        borderColor: '#059669', // Emerald
+                        backgroundColor: 'rgba(5, 150, 105, 0.05)',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#047857',
+                        pointBorderColor: '#ffffff',
+                        pointHoverRadius: 8,
+                        pointHoverBackgroundColor: '#e11d48',
+                        fill: true,
+                        tension: 0.25,
+                        yAxisID: 'y'
+                    },
+                    {
+                        label: "f'(x) Ripening Speed (°Brix/Day)",
+                        data: derivativeData,
+                        borderColor: '#d97706', // Amber/Yellow
+                        borderDash: [4, 4],
+                        backgroundColor: 'transparent',
+                        borderWidth: 2,
+                        pointBackgroundColor: '#b45309',
+                        pointBorderColor: '#ffffff',
+                        pointHoverRadius: 8,
+                        pointHoverBackgroundColor: '#e11d48',
+                        fill: false,
+                        tension: 0.25,
+                        yAxisID: 'y1'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            font: {
+                                family: 'Inter',
+                                size: 11,
+                                weight: 'semibold'
+                            },
+                            usePointStyle: true
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: '#0f172a',
+                        titleFont: { family: 'Inter', size: 12, weight: 'bold' },
+                        bodyFont: { family: 'Inter', size: 11 },
+                        padding: 10,
+                        cornerRadius: 8,
+                        callbacks: {
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.datasetIndex === 0) {
+                                    label += context.parsed.y.toFixed(2) + ' °Brix';
+                                } else {
+                                    label += context.parsed.y.toFixed(3) + ' °Brix/day';
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Ripening Stage (Days from Mature Green)',
+                            font: { family: 'Inter', size: 11, weight: 'bold' },
+                            color: '#475569'
+                        },
+                        grid: {
+                            color: '#f1f5f9'
+                        }
+                    },
+                    y: {
+                        type: 'linear',
+                        display: true,
+                        position: 'left',
+                        title: {
+                            display: true,
+                            text: 'Sugar Concentration (°Brix)',
+                            font: { family: 'Inter', size: 11, weight: 'bold' },
+                            color: '#059669'
+                        },
+                        min: 4,
+                        max: 15,
+                        grid: {
+                            color: '#f1f5f9'
+                        }
+                    },
+                    y1: {
+                        type: 'linear',
+                        display: true,
+                        position: 'right',
+                        title: {
+                            display: true,
+                            text: 'Rate of Change f\'(x) (°Brix/day)',
+                            font: { family: 'Inter', size: 11, weight: 'bold' },
+                            color: '#d97706'
+                        },
+                        min: -0.2,
+                        max: 0.5,
+                        grid: {
+                            drawOnChartArea: false // only want the grid lines for one axis
+                        }
+                    }
+                },
+                // Handle canvas click to select day
+                onClick: (evt, activeElements) => {
+                    if (activeElements.length > 0) {
+                        const index = activeElements[0].index;
+                        syncDisplay(index);
+                    }
+                }
+            },
+            plugins: [activeLinePlugin]
+        });
+
+        // Interactive Elements state sync
+        let selectedDayIndex = 15; // default center selection
+        const timeSlider = document.getElementById('timeSlider');
+        const sliderValueText = document.getElementById('sliderValueText');
+        const inspectorPanel = document.getElementById('inspectorPanel');
+
+        // Dynamic Elements for Inspector panel updating
+        const currentDayTitle = document.getElementById('currentDayTitle');
+        const brixVal = document.getElementById('brixVal');
+        const derivativeVal = document.getElementById('derivativeVal');
+        const maturityStage = document.getElementById('maturityStage');
+        const harvestLabel = document.getElementById('harvestLabel');
+        const laymanText = document.getElementById('laymanText');
+        const statusIcon = document.getElementById('statusIcon');
+
+        function syncDisplay(day) {
+            selectedDayIndex = day;
+            timeSlider.value = day;
+            sliderValueText.innerText = `Day ${day}`;
+
+            // Calculate exact math formulas
+            const brix = getSugarLevel(day);
+            const rateOfChange = getSugarDerivative(day);
+
+            // Get bioscience expert metadata
+            const stage = getStageDetail(day);
+
+            // Trigger micro UI layout animation flash
+            inspectorPanel.classList.remove('scale-100');
+            inspectorPanel.classList.add('scale-[0.98]', 'opacity-90');
+
+            setTimeout(() => {
+                // Update DOM text elements
+                currentDayTitle.innerText = `Day ${day} — ${stage.title}`;
+                brixVal.innerText = `${brix.toFixed(2)} °Brix`;
+                
+                // Formulate colored rate indicator
+                const rateText = rateOfChange >= 0 ? `+${rateOfChange.toFixed(3)}` : rateOfChange.toFixed(3);
+                derivativeVal.innerText = `${rateText} °Brix/day`;
+
+                // Set dynamic rate indicator colors
+                if (rateOfChange > 0.3) {
+                    derivativeVal.className = "text-2xl font-black text-emerald-600 mt-1";
+                } else if (rateOfChange >= 0) {
+                    derivativeVal.className = "text-2xl font-black text-amber-600 mt-1";
+                } else {
+                    derivativeVal.className = "text-2xl font-black text-rose-600 mt-1";
+                }
+
+                maturityStage.innerText = stage.brixLabel;
+                harvestLabel.innerHTML = `<i class="fa-solid ${stage.icon}"></i> ${stage.harvestInfo}`;
+                laymanText.innerHTML = `"${stage.desc}"`;
+
+                // Update Icon Badge and color classes dynamically
+                statusIcon.innerHTML = `<i class="fa-solid ${stage.icon} text-xl"></i>`;
+                statusIcon.className = `rounded-xl p-3 shadow-sm text-white ${
+                    stage.color === 'emerald' ? 'bg-emerald-600' :
+                    stage.color === 'lime' ? 'bg-lime-600' :
+                    stage.color === 'amber' ? 'bg-amber-500' :
+                    stage.color === 'orange' ? 'bg-orange-500' : 'bg-rose-600'
+                }`;
+
+                // Pop-back animation
+                inspectorPanel.classList.remove('scale-[0.98]', 'opacity-90');
+                inspectorPanel.classList.add('scale-100');
+            }, 50);
+
+            // Re-render chart to move tracking guide line
+            ripeningChart.update();
+        }
+
+        // Setup event listener on slider input
+        timeSlider.addEventListener('input', (e) => {
+            syncDisplay(parseInt(e.target.value));
+        });
+
+        // Initialize display values on load
+        window.onload = function() {
+            syncDisplay(15);
+        };
+    </script>
+</body>
+</html>
